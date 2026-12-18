@@ -39,7 +39,7 @@ A Bible reader for [Renku OS](https://github.com/RenkuOS/Source), Haiku,
 | Platform | Package | Install |
 |---|---|---|
 | Renku OS, Haiku R1/beta6 (x86_64) | `sheath-<version>-1-x86_64.hpkg` | `pkgman install ./sheath-*.hpkg` |
-| VitruvianOS 0.6 (amd64, arm64) | `sheath_<version>-1_<arch>.deb` | `sudo apt install ./sheath_*_<arch>.deb` |
+| VitruvianOS 0.7 (amd64, arm64) | `sheath_<version>-<revision>_<arch>.deb` | `sudo apt install ./sheath_*_<arch>.deb` |
 | Linux x86_64, aarch64 (X11 or Wayland) | `Sheath-<version>-<arch>.AppImage` | `chmod +x Sheath-*.AppImage && ./Sheath-*.AppImage` |
 
 Packages are on the [releases page](https://github.com/idumych/sheath/releases).
