@@ -42,6 +42,8 @@ A Bible reader for [Renku OS](https://github.com/RenkuOS/Source), Haiku,
 | VitruvianOS 0.7 (amd64, arm64) | `sheath_<version>-<revision>_<arch>.deb` | `sudo apt install ./sheath_*_<arch>.deb` |
 | Linux x86_64, aarch64 (X11 or Wayland) | `Sheath-<version>-<arch>.AppImage` | `chmod +x Sheath-*.AppImage && ./Sheath-*.AppImage` |
 
+On Renku OS, Sheath is also in [Spritz Depot](https://spritzdepot.desktoponfire.com/app/io.github.idumych.sheath), which installs it and follows new releases.
+
 Packages are on the [releases page](https://github.com/idumych/sheath/releases).
 
 ## Building
